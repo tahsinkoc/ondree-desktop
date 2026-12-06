@@ -48,6 +48,21 @@ Updates are signed with Ondree's own key, and the app refuses any update that wa
 - **Updates itself.** A small launcher checks for a new version on every start, installs it and opens the app.
 - **Made for Windows gaming.** Frameless native window, light on memory, built with Tauri instead of Electron.
 
+## Small and light
+
+The whole installer is **2.4 MB**, about the size of one photo from your phone.
+
+- **No browser packed inside.** Most desktop chat apps carry their own copy of Chrome
+  (Electron), which is why their installers run to 80 MB and more. Ondree draws its window
+  with WebView2, the engine already built into Windows 10 and 11, and does the rest in
+  native code written in Rust.
+- **A small interface.** All of Ondree's screens, fonts and artwork add up to 1.3 MB; the
+  code that runs it, voice included, is about 260 KB compressed.
+- **Quiet while you play.** Push to talk and your other hotkeys work while a game has focus.
+  Ondree only listens for its own keys and passes every key on to the game untouched.
+- **Built small on purpose.** Release builds are optimised for size, with link-time
+  optimisation, and debug information stripped out.
+
 ## A closer look
 
 <table>
