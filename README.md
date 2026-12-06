@@ -4,6 +4,7 @@
 
 <p align="center">
   <b>Voice and chat for your crew. Nobody else.</b><br />
+  <a href="https://ondree.tahsinkoc.com">ondree.tahsinkoc.com</a> · closed beta<br />
   A small, fast desktop app for one group of friends: a few voice rooms, one chat, no strangers.
 </p>
 
