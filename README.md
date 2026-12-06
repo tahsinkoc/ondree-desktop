@@ -59,7 +59,7 @@ The whole installer is **2.4 MB**, about the size of one photo from your phone.
 - **A small interface.** All of Ondree's screens, fonts and artwork add up to 1.3 MB; the
   code that runs it, voice included, is about 260 KB compressed.
 - **Light while it runs.** Under 100 MB of memory and about 1% CPU, measured on Windows 11 with
-  four friends in a voice room through three CS2 matches (about 85 MB, everything Ondree runs
+  four friends in a voice room for more than 1.5 hours (about 85 MB, everything Ondree runs
   counted).
 - **Quiet while you play.** Push to talk and your other hotkeys work while a game has focus.
   Ondree only listens for its own keys and passes every key on to the game untouched.
