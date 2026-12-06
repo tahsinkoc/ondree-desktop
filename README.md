@@ -128,6 +128,17 @@ stay signed in). Only the versions marked are affected. Those marks, and whether
 service at all, come from a small file in [`policy/`](policy), signed with the same key as the
 updates; the app ignores it unless the signature is valid.
 
+## What we're working on
+
+The next five things coming to Ondree:
+
+1. **Emoji.** An emoji picker in the chat, and reactions on messages.
+2. **Images in chat.** Paste a screenshot or drop a file into the chat and everyone sees it.
+3. **Notifications.** A desktop notification when someone @mentions you while Ondree is in the
+   tray or behind your game.
+4. **Ondree for macOS.** The same app, signed updates included, for friends on a Mac.
+5. **GIF avatars.** Your own profile picture instead of initials, animated GIFs included.
+
 ## Privacy
 
 <p align="center">
