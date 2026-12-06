@@ -107,11 +107,18 @@ The launcher checks for a new version every time you open Ondree, and the app ch
 every 30 minutes while it runs (you can turn that off in **Settings → Updates**). New
 versions download in the background and never interrupt a voice call.
 
+Now and then an update is **required**: when an old version has a serious bug, it is marked
+as must-update and shows an **Update required** screen until you update (one click, and you
+stay signed in). Only the versions marked are affected. Those marks, and whether Ondree is in
+service at all, come from a small file in [`policy/`](policy), signed with the same key as the
+updates; the app ignores it unless the signature is valid.
+
 ## Privacy
 
 <p align="center">
   <img src="docs/face-slits.jpg" alt="A face half hidden in the dark behind vertical slits of orange light" width="100%" />
 </p>
 
-Ondree talks only to the server you sign in to. No analytics, no tracking, no third-party
+Ondree talks only to its own server, plus GitHub here for updates and the signed policy
+file. No analytics, no tracking, no third-party
 accounts. Settings such as volumes and keybinds are saved on your own computer.
