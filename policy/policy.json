@@ -1,11 +1,14 @@
 {
   "v": 1,
-  "issued": "2026-12-06T05:56:25.881Z",
+  "issued": "2026-12-19T21:16:51.858Z",
   "retired": null,
-  "blocked": [],
+  "blocked": [
+    "0.7.0"
+  ],
   "minVersion": null,
   "servers": [
     "ondree.tahsinkoc.com"
   ],
-  "updateMessage": ""
+  "updateMessage": "This version can't send your voice. Update to talk again.",
+  "season": "auto"
 }
